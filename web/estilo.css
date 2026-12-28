@@ -239,6 +239,7 @@ h1{font-size:40px}.ancho>p{font-size:17px}
 
 /* Celular: lo que Gossen sumó después de Cédille */
 @media(max-width:760px){
+#nav .tec{display:none}
 .pb{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:18px;padding:18px}.pb>*{flex:none;max-width:none}.pint{margin:auto 0}.pint h1{font-size:36px}.pint p{font-size:17.5px}.pint .cons{font-size:23px}.tx{padding:16px 18px 18px}.tx p{font-size:17.5px}.tx.au{padding:22px 18px}.pq{padding:10px 12px 12px}.pq p{font-size:17.5px}.po button{font-size:16px;min-height:44px}.pqs textarea.esc{min-height:170px}.par i{width:20px}.par{padding-bottom:22px;gap:5px}
 .ata{padding:18px}.ata>p{font-size:17px}.chs{gap:8px}.chs b{font-size:17px}.atajo .lb p.pis{font-size:14.5px}.chs .cur{outline:0}
 .itl{gap:10px 6px;margin:16px 0}.itl b{font-size:25px}.itl small{font-size:14.5px}.glb{font-size:16px;max-width:calc(100vw - 24px)}
